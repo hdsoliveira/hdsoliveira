@@ -11,7 +11,7 @@
 
 ---
 
--  **Next:** **Marie Skłodowska-Curie (MSCA) Fellow** at the **University of Oxford**.
+-  **Marie Skłodowska-Curie (MSCA) Fellow** at the **University of Oxford**.
 
 ###  What I'm curious about
 
